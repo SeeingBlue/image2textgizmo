@@ -1,0 +1,17 @@
+C:\Users\flank\OneDrive\Documents\Github\Image2CSV\Image2CSV\bin\Debug\net6.0-windows\Image2CSV.exe
+C:\Users\flank\OneDrive\Documents\Github\Image2CSV\Image2CSV\bin\Debug\net6.0-windows\Image2CSV.deps.json
+C:\Users\flank\OneDrive\Documents\Github\Image2CSV\Image2CSV\bin\Debug\net6.0-windows\Image2CSV.runtimeconfig.json
+C:\Users\flank\OneDrive\Documents\Github\Image2CSV\Image2CSV\bin\Debug\net6.0-windows\Image2CSV.dll
+C:\Users\flank\OneDrive\Documents\Github\Image2CSV\Image2CSV\bin\Debug\net6.0-windows\Image2CSV.pdb
+C:\Users\flank\OneDrive\Documents\Github\Image2CSV\Image2CSV\obj\Debug\net6.0-windows\Image2CSV.vbproj.AssemblyReference.cache
+C:\Users\flank\OneDrive\Documents\Github\Image2CSV\Image2CSV\obj\Debug\net6.0-windows\Image2CSV.frmMain.resources
+C:\Users\flank\OneDrive\Documents\Github\Image2CSV\Image2CSV\obj\Debug\net6.0-windows\Image2CSV.vbproj.GenerateResource.cache
+C:\Users\flank\OneDrive\Documents\Github\Image2CSV\Image2CSV\obj\Debug\net6.0-windows\Image2CSV.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\flank\OneDrive\Documents\Github\Image2CSV\Image2CSV\obj\Debug\net6.0-windows\Image2CSV.AssemblyInfoInputs.cache
+C:\Users\flank\OneDrive\Documents\Github\Image2CSV\Image2CSV\obj\Debug\net6.0-windows\Image2CSV.AssemblyInfo.vb
+C:\Users\flank\OneDrive\Documents\Github\Image2CSV\Image2CSV\obj\Debug\net6.0-windows\Image2CSV.vbproj.CoreCompileInputs.cache
+C:\Users\flank\OneDrive\Documents\Github\Image2CSV\Image2CSV\obj\Debug\net6.0-windows\Image2CSV.dll
+C:\Users\flank\OneDrive\Documents\Github\Image2CSV\Image2CSV\obj\Debug\net6.0-windows\refint\Image2CSV.dll
+C:\Users\flank\OneDrive\Documents\Github\Image2CSV\Image2CSV\obj\Debug\net6.0-windows\Image2CSV.pdb
+C:\Users\flank\OneDrive\Documents\Github\Image2CSV\Image2CSV\obj\Debug\net6.0-windows\Image2CSV.genruntimeconfig.cache
+C:\Users\flank\OneDrive\Documents\Github\Image2CSV\Image2CSV\obj\Debug\net6.0-windows\ref\Image2CSV.dll
